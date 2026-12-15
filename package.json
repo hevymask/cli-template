@@ -1,0 +1,32 @@
+{
+  "name": "cli-template",
+  "version": "1.0.0",
+  "description": "Simple CLI template I use",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "pnpm build && node dist/index.js"
+  },
+  "keywords": [
+    "cli-template",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hevymask/cli-template.git"
+  },
+  "homepage": "https://hevymask.dev/products/program/cli-template",
+  "author": "hevymask",
+  "license": "ISC",
+  "type": "module",
+  "bin": "./dist/index.js",
+  "devDependencies": {
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@clack/prompts": "^1.9.0",
+    "citty": "^0.2.2",
+    "zod": "^4.6.7"
+  }
+}
