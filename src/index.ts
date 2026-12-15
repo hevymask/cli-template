@@ -11,8 +11,7 @@ async function greet() {
     message: "What's your name?",
     placeholder: "Enter your name",
     validate: (value) => {
-      const result = nameSchema.safeParse(value)
-      if (!result.success) {
+      if (nameSchema.safeParse(value).error) {
         return "Please enter a valid name."
       }
     }
