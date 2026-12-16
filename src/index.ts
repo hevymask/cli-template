@@ -1,6 +1,7 @@
 import { defineCommand, runMain } from "citty"
 import { intro, outro, text } from "@clack/prompts"
-import { z } from "zod"
+import { log } from "./lib/log.ts"
+import z from "zod"
 
 // This is just an example of how to use
 async function greet() {
@@ -20,6 +21,8 @@ async function greet() {
   const validatedName = nameSchema.parse(name)
   outro(`Hello, ${validatedName}!`)
 }
+
+log('This log is a test', 'Info')
 
 runMain(defineCommand({
   subCommands: {
